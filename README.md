@@ -1,9 +1,8 @@
-## Hey!
+## Hi
 
 I'm a cybersecurity student and right now, I'd like to explore cloud tech ☁️
 
 
-<img src="pam.gif" width="275">
 
 
 📫 Contact:
