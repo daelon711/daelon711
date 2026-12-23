@@ -19,7 +19,9 @@ I'm a cybersecurity student and right now, I'd like to explore cloud tech ☁️
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python)
 ![Proxmox](https://img.shields.io/badge/Proxmox-000000?style=for-the-badge&logo=proxmox)
 ![Cisco](https://img.shields.io/badge/Cisco-000000?style=for-the-badge&logo=cisco)
-
+![ELK Stack](https://img.shields.io/badge/ELK%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
 <!--
 **daelon711/daelon711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
